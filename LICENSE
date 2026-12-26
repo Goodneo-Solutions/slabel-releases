@@ -4,7 +4,16 @@ Copyright (c) 2026 Superroute Inc.
 
 You may install, use, copy and distribute this software, including inside your own products,
 on other platforms and in commercial projects. You may not sell this software on its own.
-You may not remove or change the copyright notice or the attribution. The software is provided
-"as is", without warranty of any kind.
+You may not remove or change the copyright notice or the attribution.
+
+Model files. The model files that Superroute serves sealed (encrypted) are not part of the
+permission above. They are licensed to the account that asks for them, for use through this
+software only, while its model licence is valid. You may not decrypt or extract them, get around
+the licence, publish them or pass them on apart from an installed copy of your product, use them
+with other software, or use them or their output to train, distil or tune another model.
+Superroute may end a model licence when these terms are broken. The open-source models listed in
+NOTICE stay under their own licences.
+
+The software and the model files are provided "as is", without warranty of any kind.
 
 Third-party components and models included or used: see NOTICE.
